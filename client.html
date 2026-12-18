@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MCBE・MCPE CLient</title>
+<style>
+#header_menu { /*上のバー*/
+    display: block;
+    position: fixed; /*ポジション固定*/
+    top: 0px; /*一番上に設置*/
+    left: 0px;
+    z-index: 9999; /*Z軸で数字が大きいほど手前にくる*/
+    background-color: rgba(0,0,0,0.5); /*メニューバー背景色rgb透明度(1が最大)*/
+    width: 100%; /*横幅*/
+    padding:0 0 0 0; /*上右下左の順に余白設定*/
+    }
+#header_menu a { /*aタグ設定*/
+    float: left;
+    font-size: 16px;
+    color: #fff;
+    padding: 10px;
+    }
+#header_menu a:after { /*aタグのあとの設定*/
+    display: block;
+    clear: both;
+    content: "";
+    }
+.header-menu_title {
+    font-size: 60px;
+    font-family: sans-serif;
+    font-weight: bold;
+    }
+h1 {
+    font-size: 30px;
+    }
+h2 {
+    font-size: 30px;
+    }
+main {
+    margin-top: 190px;
+    }
+</style>
+</head>
+<body>
+<header>
+  <div id="header_menu">
+  <div class="header-menu_title">MCBE・MCPE Client</div>
+  <a href="#Flarial Client">|Flarial</a>
+  <a href="#Atlas Client">|Atlas</a>
+  </div>
+</header>
+<main>
+  <h1>Flarial Client</h1>
+  <ul>
+    <li><a href="https://flarial.xyz">公式サイト</a></li>
+    <li>対応OS(PC・スマホ)：Windows・MacOS・Linux・Android・iOS</li>
+    <li>対応機種(コンソール含む)：PC・スマホ・Switch・PS・Xbox</li>
+  </ul>
+  <div class="Flarial">FlarialはすべてのOS・コンソール機器に対応している、サードパーティ製のPVP向けクライアント<br>デベロッパは高校生<br>Androidは<a href="https://play.google.com/store/apps/details?id=xyz.flarial.client">Google Play</a>からDL可能<br>コンソール
+  は<a href="https://play.google.com/store/apps/details?id=xyz.flarial.console&hl=ja">Flarial Console</a>をGoogle PlayからDLする<br>iOS(iPhone・iPad)は<a href="https://apps.apple.com/jp/app/flarial/id6828660105">App Store</a>からDL可能でコンソールも可能<br>コンソール・iOSはLAN内に表示させてそこから参加する</div>
+  <h2>Atlas Client</h2>
+  <ul>
+    <li><a href="https://atlasclient.net">公式サイト</a></li>
+    <li>対応OS(PC・スマホ)：Android・iOS</li>
+    <li>対応機種(コンソール含む)：Android・iOS(iPhone・iPad)</li>
+  </ul>
+  <div class="Atlas">Androidは<a href="https://play.google.com/store/apps/details?id=net.atlasclient.atlaspe&hl=ja">Google Play</a>からDL可能<br><a href="https://cdn.atlasclient.net/ios/launcher/latest">ipaをDL</a>して<a href="https://docs.sidestore.io/docs/installation/install">Side Store</a>または<a href="https://qiita.com/BellRin/items/6e37bd670c3afeb5dadc">E-sign</a>などのサイドローディングからアプリをDLする</div>
+</main>
+</body>
